@@ -1,0 +1,7 @@
+Stock Portfolio Tracker
+-------------------------
+TSLA value 9 = $2250
+AMZN value 14 = $2800
+MSFT value 19 = $7600
+
+Total Investment Value = $12650
